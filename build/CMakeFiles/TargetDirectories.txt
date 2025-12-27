@@ -1,0 +1,3 @@
+C:/Users/MSI/Desktop/CityPlanner/build/CMakeFiles/CityPlanner.dir
+C:/Users/MSI/Desktop/CityPlanner/build/CMakeFiles/edit_cache.dir
+C:/Users/MSI/Desktop/CityPlanner/build/CMakeFiles/rebuild_cache.dir
